@@ -1,0 +1,75 @@
+{
+  "app": {
+    "title": "MediScan",
+    "subtitle": "Multilingual Medical Report Explainer",
+    "tagline": "Let's go through your report together",
+    "disclaimer": "This tool explains your report. It does not diagnose or advise treatment. Please consult a healthcare professional."
+  },
+  "nav": {
+    "home": "Report Explainer",
+    "review": "Review Extraction",
+    "results": "Report Analysis",
+    "voiceMode": "Voice Mode",
+    "signMode": "Sign Language",
+    "responsibleAi": "Responsible AI & Safety",
+    "privacy": "Privacy & Data"
+  },
+  "languages": {
+    "en": "English",
+    "ta": "தமிழ் (Tamil)",
+    "hi": "हिन्दी (Hindi)"
+  },
+  "empty": {
+    "noReports": "No reports yet. Upload your first report to begin.",
+    "noObservations": "No lab test items extracted yet.",
+    "noExplanations": "No trusted explanation available.",
+    "noQuestions": "No questions prepared yet.",
+    "noHistory": "Your session history is clean."
+  },
+  "actions": {
+    "uploadFile": "Upload Report File",
+    "takePhoto": "Take Photo / Camera",
+    "enterText": "Quick Text / Table Entry",
+    "continue": "Continue to Review",
+    "approve": "Confirm & Explain",
+    "downloadFhir": "Download FHIR JSON",
+    "viewFhir": "View FHIR Resource",
+    "deleteEverything": "Delete all data now",
+    "saveToAccount": "Save to my account",
+    "retry": "Try again",
+    "back": "Back"
+  },
+  "urgency": {
+    "routine": "Routine Review",
+    "soon": "Discuss Soon",
+    "urgent": "Urgent Care Advisory",
+    "urgentMessage": "This report contains values or wording marked as critical. Please contact a doctor or emergency service now."
+  },
+  "flags": {
+    "normal": "Within range",
+    "low": "Below reference range",
+    "high": "Above reference range",
+    "notStated": "Not stated in report",
+    "needsReview": "Needs review"
+  },
+  "voice": {
+    "hugeButtonLabel": "Voice accessibility controller. Tap to begin spoken guidance.",
+    "tapToStart": "Tap to start voice walkthrough",
+    "listening": "Listening...",
+    "speaking": "Reading report...",
+    "paused": "Paused. Tap once to resume.",
+    "gestureHint": "Single tap: Play/Pause | Double tap: Repeat | Long press: Spoken Q&A | Swipe: Speed"
+  },
+  "sign": {
+    "title": "Indian Sign Language (ISL) Explainer",
+    "badge": "ISL Mode",
+    "disclaimer": "Sign output covers a limited vocabulary and has been reviewed by licensed educators or is pending review. Not a complete replacement for human sign interpretation.",
+    "fingerspellingFallback": "Spelling out letters (fallback mode)",
+    "betaSignInput": "Beta Sign Input: Use camera signs for Yes, No, Repeat, Next, Urgent Help."
+  },
+  "privacyNotice": {
+    "title": "Your Privacy & Data Safety",
+    "retention": "All uploaded documents and extracted records are automatically deleted after 24 hours unless explicitly saved to your account.",
+    "instantDelete": "You can permanently delete all uploaded data at any moment with one click."
+  }
+}

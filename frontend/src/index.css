@@ -1,0 +1,82 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --color-paper: #FAF9F6;
+    --color-paper-card: #FFFFFF;
+    --color-paper-elevated: #F1ECE5;
+    --color-paper-border: #E8E4DC;
+    --color-brand: #286C68;
+    --color-brand-hover: #1F5451;
+    --color-brand-light: #EAF3EF;
+    --color-brand-sage: #DCEAE2;
+    --color-ink: #293532;
+    --color-ink-muted: #697571;
+    --color-ink-subtle: #8A9692;
+    --color-state-normal: #2F7448;
+    --color-state-caution: #B45309;
+    --color-state-urgent: #A83836;
+  }
+
+  body {
+    background-color: var(--color-paper);
+    color: var(--color-ink);
+    font-size: 1.0625rem; /* 17px base for elderly readability */
+    line-height: 1.65;
+    letter-spacing: -0.01em;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  /* Headings use DM Sans */
+  h1, h2, h3, h4 {
+    font-family: 'DM Sans', 'Inter', sans-serif;
+    letter-spacing: -0.02em;
+  }
+
+  /* Language-specific shaping */
+  html[lang="ta"] body {
+    font-family: 'Noto Sans Tamil', 'Inter', sans-serif;
+    line-height: 1.8;
+  }
+
+  html[lang="hi"] body {
+    font-family: 'Noto Sans Devanagari', 'Inter', sans-serif;
+    line-height: 1.8;
+  }
+}
+
+/* Accessible focus ring for WCAG 2.2 AA / AAA keyboard navigation */
+.focus-ring:focus {
+  outline: none;
+}
+
+.focus-ring:focus-visible {
+  outline: 2px solid transparent;
+  outline-offset: 2px;
+  box-shadow: 0 0 0 2px #FAF9F6, 0 0 0 4px #286C68;
+}
+
+/* Minimum 48px touch target utility for accessibility */
+.touch-target {
+  min-height: 48px;
+  min-width: 48px;
+}
+
+/* Clean, restrained healthcare card elevation */
+.medical-card {
+  @apply bg-paper-card border border-paper-border rounded-2xl shadow-sm transition-all duration-200;
+}
+
+.medical-card:hover {
+  @apply border-brand/40 shadow-md;
+}
+
+/* Print styles */
+@media print {
+  .no-print {
+    display: none !important;
+  }
+}
